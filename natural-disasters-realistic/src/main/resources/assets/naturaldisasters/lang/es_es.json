@@ -1,0 +1,14 @@
+{
+  "naturaldisasters.title": "Natural Disasters Realistic",
+  "naturaldisasters.disaster.tornado": "Tornado",
+  "naturaldisasters.disaster.tsunami": "Tsunami",
+  "naturaldisasters.disaster.volcano": "Erupcion Volcanica",
+  "naturaldisasters.disaster.earthquake": "Terremoto",
+  "naturaldisasters.disaster.hurricane": "Huracan",
+  "naturaldisasters.disaster.thunderstorm": "Tormenta Electrica Extrema",
+  "naturaldisasters.disaster.blizzard": "Ventisca",
+  "naturaldisasters.disaster.wildfire": "Incendio Forestal",
+  "naturaldisasters.phase.formation": "Formacion",
+  "naturaldisasters.phase.intensification": "Intensificacion",
+  "naturaldisasters.phase.dissipation": "Disipacion"
+}
